@@ -1,0 +1,205 @@
+ejercicio 1
+{
+  "nombre": "cristhian Urrutia",
+  "edad": 30,
+  "genero": "Masculino",
+  "ciudad": "Medellín"
+}
+ejercicio 2
+{
+  "nombre_producto": "Camiseta",
+  "precio": 75000,
+  "categoria": "Ropa"
+}
+ejercicio 3
+{
+  "marca": "renaul logan",
+  "modelo": "famillier",
+  "año": 2022,
+  "color": "Gris"
+}
+ejercicio 4
+{
+  "nombre_curso": "adso ",
+  "duracion_horas": 60,
+  "modalidad": "presencial"
+}
+ejercicio 5
+{
+  "nombre": "olga lucia",
+  "identificacion": "101111111",
+  "programa_academico": "enfermera",
+  "activo": true
+}
+ejercicio 6
+
+{
+  "titulo": "Cien años de soledad",
+  "autor": "Gabriel García Márquez",
+  "numero_paginas": 417,
+  "editorial": "Editorial Sudamericana"
+}
+ejercicio 7
+{
+  "tipo": "gato",
+  "nombre": "luna",
+  "edad": 4,
+  "raza": "persha"
+}
+ejercicio 8
+{
+  "nombre": "Andrés moncada",
+  "cargo": "Desarrollador ",
+  "salario": 1000000,
+  "departamento": "Tecnología"
+}
+ejercicio 9
+{
+  "titulo": "Inception",
+  "genero": "Ciencia ficción",
+  "duracion": 148,
+  "año_estreno": 2010
+}
+ejercicio 10
+{
+  "titular": "Camilo albañes",
+  "tipo_cuenta": "Ahorros",
+  "saldo_actual": 20000
+}
+
+parte 2 del 11 al 20
+
+ejercicio 11
+
+    {
+  "persona_con_direcciones": {
+  "nombre": "Julián Castaño",
+          "edad": 31,
+          "direcciones": [
+          {
+            "ciudad": "Manizales",
+            "calle": "Carrera 23 #18-09",
+            "codigo_postal": "170002"
+          },
+          {
+            "ciudad": "Armenia",
+            "calle": "Calle 9 #10-55",
+            "codigo_postal": "630001"
+          }
+        ]
+      }
+    }
+
+ejercicio 12
+    {
+            "pedido_en_linea": {
+        "cliente": "Lucía Fernández",
+        "productos": [
+          { "nombre": "Tablet", "precio": 950000 },
+          { "nombre": "Stylus Pen", "precio": 120000 },
+          { "nombre": "Funda magnética", "precio": 80000 }
+        ],
+        "total": 1150000
+      }
+    }
+
+ejercicio 13
+    {
+      
+      "estudiante_con_materias": {
+        "nombre": "Felipe Rodríguez",
+        "identificacion": "1038472910",
+        "materias": [
+          { "nombre_materia": "Física", "nota": 4.1 },
+          { "nombre_materia": "Cálculo", "nota": 4.6 },
+          { "nombre_materia": "Estadística", "nota": 4.3 }
+        ]
+      }
+    }
+ejercicio 14
+    {
+      
+      "empresa": {
+        "nombre_empresa": "Innovatech Ltda.",
+        "empleados": [
+          { "nombre": "Carolina Mejía", "cargo": "CEO", "salario": 12500000 },
+          { "nombre": "David Restrepo", "cargo": "Ingeniero de Software", "salario": 7800000 },
+          { "nombre": "Valentina Morales", "cargo": "Soporte Técnico", "salario": 4800000 }
+        ]
+      }
+    }
+ejercicio 15
+    {
+      
+      "escuela": {
+        "nombre": "Instituto Nuevo Horizonte",
+        "direccion": "Calle 12 #8-44, Pereira",
+        "grados": ["Preescolar", "Primaria", "Secundaria", "Media"]
+      }
+    }
+ejercicio 16
+    {
+     
+      "viaje": {
+        "destino": "Santa Marta",
+        "fecha_inicio": "2025-06-20",
+        "fecha_fin": "2025-06-25",
+        "pasajeros": [
+          { "nombre": "Tatiana López", "edad": 29 },
+          { "nombre": "Miguel Rivera", "edad": 33 }
+        ]
+      }
+    }
+ejercicio 17
+    {
+      
+      "producto_con_proveedores": {
+        "nombre_producto": "Impresora HP LaserJet",
+        "precio": 680000,
+        "proveedores": [
+          { "nombre": "OfiMarket", "contacto": "ventas@ofimarket.com" },
+          { "nombre": "PrintStore", "contacto": "info@printstore.co" }
+        ]
+      }
+    }
+ejercicio 18
+    {
+     
+      "evento_deportivo": {
+        "nombre_evento": "Maratón de Bogotá 2025",
+        "ubicacion": "Parque Simón Bolívar",
+        "equipos_participantes": ["Runners Elite", "PowerSteps", "Marathon Club", "Velocity Team"]
+      }
+    }
+ejercicio 19
+    
+{
+     
+      "restaurante": {
+        "nombre": "La Terraza del Sabor",
+        "tipo_comida": "Comida fusión",
+        "horario": "Martes a Domingo, 12:00 PM - 11:00 PM",
+        "menu": [
+          { "plato": "Risotto de mariscos", "precio": 48000 },
+          { "plato": "Ensalada mediterránea", "precio": 32000 },
+          { "plato": "Lomo al vino tinto", "precio": 56000 }
+        ]
+      }
+    }
+
+ejercicio 20
+   
+ {
+      
+      "usuario_con_historial": {
+        "usuario": "Martín Gutiérrez",
+        "correo": "martin.gutierrez@example.com",
+        "historial_compras": [
+          { "fecha": "2025-02-14", "producto": "Auriculares Bluetooth", "valor_total": 250000 },
+          { "fecha": "2025-04-09", "producto": "Reloj inteligente", "valor_total": 600000 },
+          { "fecha": "2025-08-01", "producto": "Chaqueta impermeable", "valor_total": 180000 }
+        ]
+      }
+}
+    
+
