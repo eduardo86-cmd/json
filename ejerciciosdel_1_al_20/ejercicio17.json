@@ -1,0 +1,11 @@
+{
+      
+      "producto_con_proveedores": {
+        "nombre_producto": "Impresora HP LaserJet",
+        "precio": 680000,
+        "proveedores": [
+          { "nombre": "OfiMarket", "contacto": "ventas@ofimarket.com" },
+          { "nombre": "PrintStore", "contacto": "info@printstore.co" }
+        ]
+      }
+    }

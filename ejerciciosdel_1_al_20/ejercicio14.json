@@ -1,0 +1,11 @@
+{
+      
+      "empresa": {
+        "nombre_empresa": "Innovatech Ltda.",
+        "empleados": [
+          { "nombre": "Carolina Mejía", "cargo": "CEO", "salario": 12500000 },
+          { "nombre": "David Restrepo", "cargo": "Ingeniero de Software", "salario": 7800000 },
+          { "nombre": "Valentina Morales", "cargo": "Soporte Técnico", "salario": 4800000 }
+        ]
+      }
+    }

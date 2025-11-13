@@ -1,0 +1,11 @@
+ {
+            "pedido_en_linea": {
+        "cliente": "Lucía Fernández",
+        "productos": [
+          { "nombre": "Tablet", "precio": 950000 },
+          { "nombre": "Stylus Pen", "precio": 120000 },
+          { "nombre": "Funda magnética", "precio": 80000 }
+        ],
+        "total": 1150000
+      }
+    }

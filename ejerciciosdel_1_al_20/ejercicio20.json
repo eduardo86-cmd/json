@@ -1,0 +1,12 @@
+ {
+      
+      "usuario_con_historial": {
+        "usuario": "Martín Gutiérrez",
+        "correo": "martin.gutierrez@example.com",
+        "historial_compras": [
+          { "fecha": "2025-02-14", "producto": "Auriculares Bluetooth", "valor_total": 250000 },
+          { "fecha": "2025-04-09", "producto": "Reloj inteligente", "valor_total": 600000 },
+          { "fecha": "2025-08-01", "producto": "Chaqueta impermeable", "valor_total": 180000 }
+        ]
+      }
+}

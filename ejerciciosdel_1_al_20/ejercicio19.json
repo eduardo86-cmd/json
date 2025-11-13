@@ -1,0 +1,13 @@
+{
+     
+      "restaurante": {
+        "nombre": "La Terraza del Sabor",
+        "tipo_comida": "Comida fusión",
+        "horario": "Martes a Domingo, 12:00 PM - 11:00 PM",
+        "menu": [
+          { "plato": "Risotto de mariscos", "precio": 48000 },
+          { "plato": "Ensalada mediterránea", "precio": 32000 },
+          { "plato": "Lomo al vino tinto", "precio": 56000 }
+        ]
+      }
+    }

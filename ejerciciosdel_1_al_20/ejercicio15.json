@@ -1,0 +1,8 @@
+ {
+      
+      "escuela": {
+        "nombre": "Instituto Nuevo Horizonte",
+        "direccion": "Calle 12 #8-44, Pereira",
+        "grados": ["Preescolar", "Primaria", "Secundaria", "Media"]
+      }
+    }

@@ -1,0 +1,18 @@
+    {
+  "persona_con_direcciones": {
+  "nombre": "Julián Castaño",
+          "edad": 31,
+          "direcciones": [
+          {
+            "ciudad": "Manizales",
+            "calle": "Carrera 23 #18-09",
+            "codigo_postal": "170002"
+          },
+          {
+            "ciudad": "Armenia",
+            "calle": "Calle 9 #10-55",
+            "codigo_postal": "630001"
+          }
+        ]
+      }
+    }

@@ -1,0 +1,12 @@
+{
+      
+      "estudiante_con_materias": {
+        "nombre": "Felipe Rodríguez",
+        "identificacion": "1038472910",
+        "materias": [
+          { "nombre_materia": "Física", "nota": 4.1 },
+          { "nombre_materia": "Cálculo", "nota": 4.6 },
+          { "nombre_materia": "Estadística", "nota": 4.3 }
+        ]
+      }
+    }

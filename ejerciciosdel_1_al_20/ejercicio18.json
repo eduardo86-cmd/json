@@ -1,0 +1,8 @@
+{
+     
+      "evento_deportivo": {
+        "nombre_evento": "Maratón de Bogotá 2025",
+        "ubicacion": "Parque Simón Bolívar",
+        "equipos_participantes": ["Runners Elite", "PowerSteps", "Marathon Club", "Velocity Team"]
+      }
+    }

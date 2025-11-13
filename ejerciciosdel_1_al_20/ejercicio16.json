@@ -1,0 +1,12 @@
+{
+     
+      "viaje": {
+        "destino": "Santa Marta",
+        "fecha_inicio": "2025-06-20",
+        "fecha_fin": "2025-06-25",
+        "pasajeros": [
+          { "nombre": "Tatiana López", "edad": 29 },
+          { "nombre": "Miguel Rivera", "edad": 33 }
+        ]
+      }
+    }
